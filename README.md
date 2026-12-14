@@ -126,9 +126,4 @@ demo.close()
 ### RESULT:
 Thus,designing and deploying a prototype application for image generation utilizing the Stable Diffusion model, integrated with the Gradio UI framework for interactive user engagement and evaluation has been done successfully.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/96e07bac-d7af-43ec-8c14-a9962f75b2d7" />
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6c01ee9d-82f9-4059-b3c2-cfab8ec4c020" />
-
-### RESULT:
-Thus,designing and deploying a prototype application for image generation utilizing the Stable Diffusion model, integrated with the Gradio UI framework for interactive user engagement and evaluation has been done successfully.
